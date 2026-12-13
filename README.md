@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Decay 👋
 
-<!--
-**decayingmidwest/decayingmidwest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Decay**, the photographer and filmmaker behind **DecayingMidwest**. I started exploring abandoned buildings around Chicago and now document abandoned places around the world: factories, malls, stadiums, churches and more.
 
-Here are some ideas to get you started:
+## Watch and read
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎬 **YouTube:** [youtube.com/@decayingmidwest](https://youtube.com/@decayingmidwest)
+- 📝 **Blog:** [blog.decayingmidwest.com](https://blog.decayingmidwest.com/)
+- 🌐 **Website:** [decayingmidwest.com](https://decayingmidwest.com/)
+- 📸 **Instagram:** [instagram.com/decayingmidwest](https://instagram.com/decayingmidwest)
+- 🎥 **TikTok:** [tiktok.com/@decayingmidwest](https://tiktok.com/@decayingmidwest)
+
+## A few places I've explored
+
+- [Inside the abandoned Chicago Tribune printing plant](https://blog.decayingmidwest.com/abandoned-chicago-tribune-newspaper-factory/), Chicago, Illinois
+- [Abandoned Kentucky Speedway](https://blog.decayingmidwest.com/abandoned-kentucky-speedway/), Sparta, Kentucky
+- [Allstate's old headquarters](https://blog.decayingmidwest.com/abandoned-allstate-headquarters/), Northbrook, Illinois
+- [Abandoned Chesterfield Mall](https://blog.decayingmidwest.com/abandoned-chesterfield-mall/), Chesterfield, Missouri
+
+> Abandoned buildings are dangerous. Don't go into them, and if you do, never go alone.
